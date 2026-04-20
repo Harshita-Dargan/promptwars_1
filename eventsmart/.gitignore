@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Dependencies
+node_modules/
+backend/__pycache__/
+backend/.pytest_cache/
+*.pyc
+
+# Local Data Volumes
+postgres_data/
+redis_data/
+
+# Next.js
+.next/
+out/
+build/
+
+# Editor/OS
+.DS_Store
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
